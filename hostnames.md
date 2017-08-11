@@ -6,7 +6,7 @@
 * used to identify the device in various forms of electronic communication, such as World Wide Web
 * may be simple names consisting of a single word or phrase, or they may be structured
  
-* Background
+## Background
 
 * With the advent of the Internet, the requirements for enabling computers to communicate with each other on a network included the concept of the **hostname**. 
 * began as a simple string of alphanumeric characters (and possibly a hyphen) and has evolved to its current definition, where 
@@ -16,12 +16,6 @@
     * A complete domain name (that is, an **(FQDN)** includes the **name of the host concatenated with its domain name**. 
     * naming convention allows for a hierarchy of domain names with the host name being the most specific (and "left-most") part.
 * To summarize, a **Fully Qualified Domain Name** that **uniquely and absolutely names a computer**. It is **composed of the host name and the domain name**. The **domain name** in turn is **one or more domain labels that place the computer in the DNS naming hierarchy**. The **host name** and the **domain name** labels are **separated by periods** and the **total length of the hostname cannot exceed 255 characters**.
-
-## How does it work?
-
-* The true "name" a computer needs in order to communicate on a network is actually a set of numbers.
-* The original computers connected as the Internet used small integers as the host number. For TCP/IP, the main protocol used by the Internet, each computer has a network IP address that follows a specific set of rules to assure its uniqueness and validity. (Additionally, port numbers further specify the access points for particular services on a computer).
-
 
 ## Helpful Diagram
 <img src="https://help.dyn.com/wp-content/uploads/2015/11/AnatomyOfAHostname.png" />
